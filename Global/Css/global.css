@@ -1,0 +1,139 @@
+body{
+    background-color: rgb(245, 245, 245);
+    font-family: sans-serif;
+    color: black;
+}
+.navbar{
+    margin: 0;
+    padding: 0;
+    background-color: rgb(231, 219, 219);
+    box-sizing: border-box;
+    align-items: center;
+   
+
+}
+.premium{
+    background-color: white;
+    color: black;
+    font-family: system-ui, sans-serif;
+    font-weight: 500;
+    border-radius: 15px;
+    border-color: rgb(172, 172, 214);
+    display: block;
+    width:150px;
+    position: absolute;
+    right: 20px; 
+    z-index: 2;
+   
+  
+    
+}
+.premium:nth-of-type(1) {
+    top: 40px
+}
+.premium:nth-of-type(2) {
+    top: 100px;
+}
+.premium:nth-of-type(3) {
+    top: 160px;
+}
+
+.image-container img{
+    display: flex;
+    margin: 200;
+    flex-direction: column;
+  
+  
+}
+.image-container{
+    position: relative;
+    display: block;
+
+
+}
+select{
+    text-decoration: none;
+}
+ul{
+    list-style-type: none;
+     overflow: hidden;
+     display: flex;
+     gap: 20px;
+    
+}
+li{
+    float: left;
+    
+
+}
+
+li a{
+    display: inline-block;
+    padding: 14px 15px;
+    text-decoration: none;
+    color: black;
+    
+
+}li a:hover{
+    color: blue;
+
+}
+
+button{
+    display: inline-flexbox;
+    background-color: rgb(50, 50, 173);
+    color: white;
+    padding: 6px;
+    margin: 6px;
+    border-radius: 5px;
+  
+    
+}
+img{
+      
+    float: inline-end;
+     margin: 20px;
+     padding: 20px;
+      border-radius: 40px;
+     
+  
+}
+h1{
+    color: black;
+    font-size: 60px;
+    font-family: sans-serif;
+}
+h3{
+    color: rgb(24, 24, 146);
+    font-size: 25px;
+    font-family: sans-serif;
+}
+p{
+    color: rgb(104, 97, 97);
+    font-size: 18px;
+}
+.black{
+    color: black;
+    font-weight: 600;
+}
+.right{
+    float: right;
+    padding: 12px;
+    margin: 2px;
+    cursor: pointer;
+    
+    
+}
+.left{
+    float: left;
+    padding: 80;
+    margin: 80;
+    cursor: pointer;
+}
+
+.view{
+    background-color: white;
+    color: rgb(7, 7, 109);
+    font-weight:800;
+    border-color: rgb(133, 133, 185);
+}
